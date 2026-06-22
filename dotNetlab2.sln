@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dotNetlab2", "dotNetlab2\dotNetlab2.csproj", "{EC2E0A34-D21C-4293-98D0-F23E373BCC53}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EC2E0A34-D21C-4293-98D0-F23E373BCC53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC2E0A34-D21C-4293-98D0-F23E373BCC53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC2E0A34-D21C-4293-98D0-F23E373BCC53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC2E0A34-D21C-4293-98D0-F23E373BCC53}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
